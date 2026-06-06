@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: #0f0f0f;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #1a1a1a; }
+  ::-webkit-scrollbar-thumb { background: #444; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #f97316; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-600 text-white font-medium px-5 py-2.5 rounded-xl transition-all duration-200 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-outline {
+    @apply border border-orange-500 text-orange-400 hover:bg-orange-500 hover:text-white font-medium px-5 py-2.5 rounded-xl transition-all duration-200 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply text-gray-400 hover:text-white hover:bg-white/10 px-4 py-2 rounded-lg transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-[#1a1a1a] border border-[#2a2a2a] rounded-2xl overflow-hidden;
+  }
+
+  .input-field {
+    @apply bg-[#222] border border-[#333] text-white rounded-xl px-4 py-3 w-full focus:outline-none focus:border-orange-500 transition-colors placeholder:text-gray-600;
+  }
+
+  .badge {
+    @apply text-xs font-medium px-2.5 py-1 rounded-full;
+  }
+
+  .status-pending { @apply bg-yellow-500/20 text-yellow-400; }
+  .status-paid_escrow { @apply bg-blue-500/20 text-blue-400; }
+  .status-delivered { @apply bg-purple-500/20 text-purple-400; }
+  .status-completed { @apply bg-green-500/20 text-green-400; }
+  .status-cancelled { @apply bg-red-500/20 text-red-400; }
+}
