@@ -108,8 +108,8 @@ cd ..
 The `backend/.env` file is pre-configured for local development:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/snapnshop
-JWT_SECRET=snapnshop_super_secret_jwt_key_2024
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
 JWT_EXPIRE=7d
 NODE_ENV=development
 ```
